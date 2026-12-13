@@ -79,10 +79,14 @@ The control protocol assumes that any packet can be lost:
 ## Building
 
 ```sh
-cargo build --release                                   # Linux
-cargo build --release --target x86_64-pc-windows-gnu    # Windows (needs mingw-w64)
+cargo build --release --target x86_64-unknown-linux-musl   # Linux, static: runs on any distro
+cargo build --release --target x86_64-pc-windows-gnu       # Windows (needs mingw-w64)
+cargo build --release                                      # Linux, dynamic (glibc 2.34+)
 cargo test
 ```
+
+The release profile uses fat LTO, a single codegen unit and stripped binaries.
+Pre-built binaries are attached to each GitHub release.
 
 Notes on Windows:
 
