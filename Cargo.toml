@@ -4,6 +4,8 @@ version = "0.1.0"
 authors = ["Ravelund"]
 description = "UDP packet-loss meter (iperf-style client/server). Made By Ravelund"
 edition = "2024"
+license = "MIT"
+repository = "https://github.com/ravelund/RustyDropper"
 
 [dependencies]
 chrono = "0.4.46"

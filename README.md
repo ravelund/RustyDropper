@@ -82,3 +82,7 @@ Merknader om Windows:
 - Windows ignorerer vanligvis DSCP som settes av programmer. Bruk en QoS-policy (`New-NetQosPolicy`) og sjekk merkingen med en pakkefangst.
 
 Linux begrenser mottaksbufferen til `net.core.rmem_max`. Ved høye rater bør den økes, for eksempel med `sysctl -w net.core.rmem_max=8388608`.
+
+## Lisens
+
+MIT, se [LICENSE](LICENSE).
